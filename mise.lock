@@ -8,6 +8,12 @@ aube = { path = ".mise/locks/cspell/10.4.0", digest = "sha256:65c8705e4e9922e758
 backend = "npm:cspell"
 specifiers = ["10.4.0"]
 
+[[tools.markdownlint-cli2]]
+version = "0.24.2"
+aube = { path = ".mise/locks/markdownlint-cli2/0.24.2", digest = "sha256:db093e2bac71e1c526358d67e3105d4d68674de1f8a7ab8d2150ca4489f89451" }
+backend = "npm:markdownlint-cli2"
+specifiers = ["0"]
+
 [[tools.node]]
 version = "26.13.0"
 backend = "core:node"
