@@ -11,7 +11,8 @@ TASK_X_GENTLE_FORCE = 1
 
 [tools]
 cspell = "10.4.0"
-node = "26"       # Needed for cspell
+markdownlint-cli2 = "0"
+node = "26"             # Needed for cspell
 prettier = "3"
 task = "3"
 uv = "0"
