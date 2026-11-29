@@ -11,6 +11,16 @@ tasks:
       - mise exec -- uv run ruff format --check
       - mise exec -- uv run mypy .
 
+  docs:
+    desc: Check documentation for style issues
+    sources:
+      - '**/*.md'
+      - '.vscode/.markdownlint-cli2.yaml'
+    cmds:
+      - mise exec -- markdownlint-cli2 --config {{.CONFIG}}
+    vars:
+      CONFIG: .vscode/.markdownlint-cli2.yaml
+
   grammar:
     desc: Check codebase for grammar issues
     cmds:
