@@ -43,8 +43,9 @@ tasks:
     deps:
       - task: install
     cmds:
-      - task: lint:grammar
       - task: lint:python
+      - task: lint:grammar
+      - task: lint:docs
       - task: lint:security
 
   test:
