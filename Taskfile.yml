@@ -1,6 +1,7 @@
 version: '3'
 
 includes:
+  audit: ./tasks/audit.yml
   build: ./tasks/build.yml
   clean: ./tasks/clean.yml
   format: ./tasks/format.yml
@@ -46,7 +47,17 @@ tasks:
       - task: lint:python
       - task: lint:grammar
       - task: lint:docs
-      - task: lint:security
+      - task: audit
+
+  audit:
+    desc: Audit the codebase for security issues
+    # Only run audit locally to not block Dependabot security updates in CI.
+    if: '[ "$CI" != "true" ]'
+    deps:
+      - task: install
+    cmds:
+      - task: audit:tools
+      - task: audit:python
 
   test:
     desc: Run tests
