@@ -28,9 +28,3 @@ tasks:
     vars:
       CONFIG: .vscode/cspell.json
       FLAGS: --unique --show-context --gitignore --cache
-
-  security:
-    desc: Audit codebase for security issues
-    cmds:
-      # TODO: Check flags
-      - mise exec -- uv audit --locked

@@ -1,0 +1,15 @@
+version: '3'
+
+tasks:
+  tools:
+    desc: Audit tools for security issues
+    cmds:
+      - mise audit
+
+  python:
+    desc: Audit locked Python dependencies for vulnerabilities
+    cmds:
+      - mise exec -- uv audit --locked {{.AUDIT_FLAGS}}
+    vars:
+      IGNORED_ADVISORIES: []
+      AUDIT_FLAGS: '{{range .IGNORED_ADVISORIES}}--ignore {{quote .}} {{end}}'
