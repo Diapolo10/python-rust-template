@@ -17,6 +17,6 @@ permissions:
 
 jobs:
   codeql:
-    uses: diapolo10/.github/.github/workflows/codeql.yml@aec28ea475a1a1793f55bf72f13255630b332232
+    uses: diapolo10/.github/.github/workflows/codeql.yml@6834dd882d33485edf3872ea5607af54f014f387
     with:
       languages: '["actions", "python", "rust"]'
