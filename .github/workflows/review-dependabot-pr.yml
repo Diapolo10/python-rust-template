@@ -8,7 +8,7 @@ on:
 
 jobs:
   review-dependabot-pr:
-    uses: diapolo10/.github/.github/workflows/review-dependabot-pr.yml@6834dd882d33485edf3872ea5607af54f014f387
+    uses: diapolo10/.github/.github/workflows/review-dependabot-pr.yml@8ec1f0dcbfbcb7eda0c0f35cb0f9e0b6c0d1d898
     permissions:
       contents: write
       pull-requests: write
