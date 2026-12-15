@@ -20,6 +20,4 @@ tasks:
   yaml:
     desc: Format YAML files
     cmds:
-      - mise exec -- prettier --config {{.CONFIG_FILE}} --write .
-    vars:
-      CONFIG_FILE: .vscode/.prettierrc
+      - mise exec -- prettier --write .
