@@ -21,22 +21,23 @@
     "https://json-schemastore.org/": true,
     "https://www.schemastore.org/": true
   },
-  "markdownlint.configFile": "${workspaceFolder}/.vscode/.markdownlint-cli2.yaml",
   "mise.configureExtensionsIncludeGlobalTools": false,
   "mise.configureExtensionsUseSymLinks": true,
   "mypy-type-checker.importStrategy": "useBundled",
   "mypy-type-checker.preferDaemon": true,
   "mypy-type-checker.reportingScope": "workspace",
-  "prettier.configPath": "${workspaceFolder}/.vscode/.prettierrc",
+  "prettier.configPath": ".vscode/.prettierrc",
   "python.testing.pytestEnabled": true,
   "python.testing.unittestEnabled": false,
   "ruff.importStrategy": "useBundled",
+  "rumdl.configPath": "./pyproject.toml",
+  "rumdl.fixOnSave": true,
   "terminal.integrated.scrollback": 100000,
   "yaml.schemas": {
     "https://taskfile.dev/schema.json": ["**/tasks/*.{yaml,yml}", "**/Taskfile.yml"]
   },
   "[markdown]": {
-    "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+    "editor.defaultFormatter": "rvben.rumdl"
   },
   "[python]": {
     "editor.defaultFormatter": "charliermarsh.ruff",

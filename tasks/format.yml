@@ -3,15 +3,19 @@ version: '3'
 tasks:
   python:
     desc: Format Python code
+    sources:
+      - '**/*.py'
+      - pyproject.toml
     cmds:
       - mise exec -- uv run ruff format
 
   markdown:
     desc: Format Markdown files
+    sources:
+      - '**/*.md'
+      - 'pyproject.toml'
     cmds:
-      - mise exec -- prettier --config {{.CONFIG_FILE}} --write .
-    vars:
-      CONFIG_FILE: .vscode/.prettierrc
+      - mise exec -- rumdl format .
 
   yaml:
     desc: Format YAML files

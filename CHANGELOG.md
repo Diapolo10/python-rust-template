@@ -75,16 +75,3 @@ This is the initial version of the project.
 
 [CHANGELOG.md]: https://keepachangelog.com/en/1.1.0/
 [Semantic Versioning]: http://semver.org/
-
-<!-- markdownlint-configure-file {
-    "MD022": false,
-    "MD024": false,
-    "MD030": false,
-    "MD032": false
-} -->
-<!--
-    MD022: Blanks around headings
-    MD024: No duplicate headings
-    MD030: Spaces after list markers
-    MD032: Blanks around lists
--->
