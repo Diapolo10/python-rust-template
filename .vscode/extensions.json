@@ -1,7 +1,6 @@
 {
   "recommendations": [
     "charliermarsh.ruff",
-    "davidanson.vscode-markdownlint",
     "dlech.chmod",
     "eamodio.gitlens",
     "esbenp.prettier-vscode",
@@ -12,6 +11,7 @@
     "ms-python.python",
     "ms-python.vscode-pylance",
     "redhat.vscode-yaml",
+    "rvben.rumdl",
     "streetsidesoftware.code-spell-checker",
     "tamasfe.even-better-toml",
     "usernamehw.errorlens",

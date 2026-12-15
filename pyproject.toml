@@ -39,8 +39,8 @@ dev = [
     "pytest>=9.2.0",
     "pytest-benchmark>=5.3.1",
     "pytest-cov>=7.1.0",
-    "pytest-xdist[psutil]>=3.8.0",
-    "ruff>=0.17.6",
+    "pytest-xdist[psutil]>=3.9.0",
+    "ruff>=0.17.7",
     "sphinx>=9.2.0",
 ]
 
@@ -117,6 +117,24 @@ max-statements = 80
 
 [tool.ruff.lint.flake8-tidy-imports]
 ban-relative-imports = "all"
+
+[tool.rumdl.global]
+extend-disable = ["MD033"]
+flavor = "gfm"
+line-length = 120
+respect-gitignore = true
+
+[tool.rumdl.per-file-ignores]
+"CHANGELOG.md" = [
+    "MD022", # Blanks around headings
+    "MD024", # No duplicate headings
+    "MD030", # Spaces after list markers
+    "MD032", # Blanks around lists
+]
+
+[tool.rumdl.MD024]
+# Multiple headers with the same content
+siblings-only = true
 
 [tool.uv]
 constraint-dependencies = ["pygments>=2.20.0"]
